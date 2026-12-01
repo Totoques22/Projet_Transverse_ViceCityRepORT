@@ -106,3 +106,17 @@ h1 {
 .lien-plan {
     color: var(--couleur-primaire-texte-rose)
 }
+
+nav {
+    gap: 10 px;
+    padding: 10 px;
+}
+
+nav a {
+    color: var(--couleur-primaire-sous-texte);
+    padding: 10px;
+}
+
+nav a:hover {
+    color: var(--couleur-primaire-texte-bleu);
+}
