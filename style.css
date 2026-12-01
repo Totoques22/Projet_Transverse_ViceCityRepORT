@@ -66,9 +66,8 @@ h1 {
 
 .section-plan,
 .section-signalements {
-    background-color: white;
-    padding: 20px;
-    border-radius: 10px;
+    background-color: var(--couleur-primaire-fond);
+    padding: 10px;
 }
 
 .section-plan img {
@@ -79,7 +78,7 @@ h1 {
 .signalement {
     padding: 12px;
     margin-bottom: 12px;
-    border: 1px solid #ddd;
+    border: 1px solid var(--couleur-primaire-sous-texte);
     border-radius: 8px;
 }
 
@@ -89,7 +88,7 @@ h1 {
     margin-bottom: 20px;
     box-sizing: border-box;
 
-    border: 1px solid #806A96;
+    border: 4px solid var(--couleur-primaire-texte-bleu);
     border-radius: 8px;
 
     font-size: 16px;
@@ -97,5 +96,13 @@ h1 {
 }
 
 #recherche-signalement:focus {
-    border-color: #D92383;
+    border-color: var(--couleur-primaire-texte-rose);
+}
+
+.lien-signalement {
+    color: var(--couleur-primaire-texte-bleu)
+}
+
+.lien-plan {
+    color: var(--couleur-primaire-texte-rose)
 }
