@@ -1,0 +1,101 @@
+/* Thème clair par défaut */
+:root {
+  --couleur-primaire-texte: #2A1740;
+  --couleur-primaire-texte-rose: #D92383;
+  --couleur-primaire-texte-bleu:  #168E99;
+  --couleur-primaire-sous-texte:  #806A96;
+  --couleur-primaire-fond: #FFF9F2;
+}
+
+/*Mode sombre automatique (selon les réglages du système) */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --couleur-primaire-texte : #FFF3E3;
+    --couleur-primaire-texte-rose: #F23DA0;
+    --couleur-primaire-texte-bleu: #2AB0BB;
+    --couleur-primaire-sous-texte: #9B84B2;
+    --couleur-primaire-fond: #220D40;
+  }
+}
+
+/* 3. Mode sombre forcé (via un bouton JS) 
+obsolete si le mode en rfonction de la machine fonxgtionne 
+[data-theme="dark"] {
+  --couleur-primaire: #60a5fa;
+  --couleur-primaire-foncee: #93c5fd;
+  --couleur-primaire-fond: rgb(from var(--couleur-primaire) r g b / 18%);
+  
+  --couleur-fond: #0f172a;
+  --couleur-surface: #1e293b;
+  --couleur-texte: #f8fafc;
+}*/
+
+body {
+    background-color: var(--couleur-primaire-fond);
+    color: var(--couleur-primaire-texte);
+
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 30px;
+}
+
+/* Titre principal */
+h1 {
+    color: var(--couleur-primaire-texte);
+}
+
+/* Texte rose */
+.texte-rose {
+    color: var(--couleur-primaire-texte-rose);
+}
+
+/* Texte bleu */
+.texte-bleu {
+    color: var(--couleur-primaire-texte-bleu);
+}
+
+/* Sous-texte */
+.sous-texte {
+    color: var(--couleur-primaire-sous-texte);
+}
+
+.contenu {
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.section-plan,
+.section-signalements {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.section-plan img {
+    width: 100%;
+    height: auto;
+}
+
+.signalement {
+    padding: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+#recherche-signalement {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+
+    border: 1px solid #806A96;
+    border-radius: 8px;
+
+    font-size: 16px;
+    outline: none;
+}
+
+#recherche-signalement:focus {
+    border-color: #D92383;
+}

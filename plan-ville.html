@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Plan de Vice City</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="plan-ville.js" defer></script>
+</head>
+<body>
+  <h1>Plan de Vice City</h1>
+
+    <main class="contenu">
+
+        <!-- Partie plan -->
+        <section class="section-plan">
+            <h2>Plan de la ville</h2>
+
+            <img
+                id="plan-ville"
+                src="http://localhost:3000/api/plan.svg"
+                alt="Plan des quartiers de Vice City"
+            >
+        </section>
+
+        <!-- Partie signalements -->
+        <section class="section-signalements">
+            <h2>Liste des signalements</h2>
+
+            <input
+            type="text"
+            id="recherche-signalement"
+            placeholder="Rechercher un signalement..."
+            >
+            
+            <div id="liste-signalements">
+                <!--a completer -->
+                Chargement des signalements...
+            </div>
+        </section>
+
+    </main>
+</body>
+</html>
