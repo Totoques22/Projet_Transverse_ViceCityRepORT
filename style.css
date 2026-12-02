@@ -120,3 +120,11 @@ nav a {
 nav a:hover {
     color: var(--couleur-primaire-texte-bleu);
 }
+
+#formSignalement section {
+    margin-bottom: 30px;
+}
+
+#planVille {
+    max-width: 900px;
+}

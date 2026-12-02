@@ -26,6 +26,10 @@ async function chargerSignalements() {
 
         const signalements = resultat.donnees;
 
+        //test nom variable 
+        console.log("Premier signalement :", signalements[0]);
+        console.log("Propriétés disponibles :", Object.keys(signalements[0]));
+
         console.log("Signalements récupérés :", signalements);
         // Récupération du tableau de signalements
         //const signalements = resultat.donnees.donnees;

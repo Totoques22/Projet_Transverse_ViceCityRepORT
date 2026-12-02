@@ -6,27 +6,71 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Bonjour le monde</h1>
+  <h1>Site de signalement des problemes publiques de Vice City</h1>
   
     <!-- centralisé le header en typescript si temps -->
     <header>
     <nav>
-        <a href="/main.html" class="lien-signalement">Signaler</a>
-        <a href="/plan-ville.html" class="lien-plan">Carte et liste des signalements</a>
+        <a href="./main.html" class="lien-signalement">Signaler</a>
+        <a href="./plan-ville.html" class="lien-plan">Carte et liste des signalements</a>
     </nav>
     </header>
+    <form id="formSignalement">
 
+        <!-- Etape 1 : Catégorie -->
+        <section>
+            <h3>1. Nature du problème</h3>
 
-    <p class="texte-rose">
-        Categorie
-    </p>
+            <label for="categorie">Catégorie</label>
+            <select id="categorie" required>
+                <option value="">Choisir une catégorie</option>
+            </select>
 
-    <p class="texte-bleu">
-        Position
-    </p>
+            <label for="sousCategorie">Sous-catégorie</label>
+            <select id="sousCategorie" required disabled>
+                <option value="">Choisir une sous-catégorie</option>
+            </select>
 
-    <p class="texte-rose">
-        Photo
-    </p>
+            <p id="informationCategorie"></p>
+        </section>
+
+        <!-- Etape 2 : Position -->
+        <section>
+            <h3>2. Localisation</h3>
+
+            <p>Clique sur le plan pour indiquer l'emplacement du problème.</p>
+
+            <img
+                id="planVille"
+                src="http://localhost:3000/api/plan.svg"
+                alt="Plan des quartiers de Vice City">
+
+            <p id="informationPosition">
+                Aucune position sélectionnée.
+            </p>
+
+            <label for="adresse">Adresse (facultative)</label>
+            <input type="text" id="adresse" maxlength="200">
+
+        </section>
+
+        <!-- Etape 3 : Description et photo -->
+        <section>
+            <h3>3. Description et photo</h3>
+
+            <label for="photo">Photo</label>
+            <input type="file" id="photo" accept="image/jpeg,image/png,image/webp">
+
+            <p id="informationPhoto"></p>
+        </section>
+
+        <button type="submit">Envoyer le signalement</button>
+
+    </form>
+
+    <p id="resultat"></p>
+
+    <script src="main.js"></script>
+
 </body>
 </html>
